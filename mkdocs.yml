@@ -1,0 +1,106 @@
+site_name: "Da Monitoria à Avaliação — Relatório"
+site_url: "https://darciogm.github.io/graders-micro"
+site_description: "Projeto-Piloto de Correção de Provas por Monitores — Microeconomia II, Insper"
+site_author: "Darcio Genicolo-Martins"
+
+theme:
+  name: material
+  custom_dir: overrides
+  font: false
+  palette:
+    - scheme: default
+      primary: custom
+      accent: red
+      toggle:
+        icon: material/brightness-7
+        name: Switch to dark mode
+    - scheme: slate
+      primary: custom
+      accent: red
+      toggle:
+        icon: material/brightness-4
+        name: Switch to light mode
+  features:
+    - navigation.tabs
+    - navigation.top
+    - navigation.footer
+    - toc.integrate
+    - search.suggest
+    - search.highlight
+    - content.tabs.link
+  icon:
+    logo: material/school
+
+nav:
+  - Início: index.md
+  - Contexto:
+    - Introdução: introducao.md
+    - Descrição das Avaliações: descricao-avaliacoes.md
+    - Metodologia de Correção: metodologia.md
+  - Resultados:
+    - Avaliação Intermediária (AI): resultados-ai.md
+    - Avaliação Final (AF): resultados-af.md
+    - Comparativo AI × AF: comparativo.md
+  - Evidência:
+    - Confiabilidade e Equidade: evidencia.md
+    - Conclusões e Recomendações: conclusoes.md
+  - Apêndices:
+    - "AI — Documentação e Análise": apendice-ai.md
+    - "AF — Documentação e Análise": apendice-af.md
+    - "Comparativo AI × AF": apendice-comparativo.md
+    - Cronograma: cronograma.md
+  - Referências: referencias.md
+
+plugins:
+  - search
+  - glightbox:
+      touchNavigation: true
+      loop: false
+      effect: zoom
+      slide_effect: slide
+      width: "100%"
+      height: auto
+      zoomable: true
+      draggable: true
+
+markdown_extensions:
+  - admonition
+  - pymdownx.details
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+  - pymdownx.tabbed:
+      alternate_style: true
+  - pymdownx.arithmatex:
+      generic: true
+  - pymdownx.mark
+  - pymdownx.critic
+  - pymdownx.keys
+  - pymdownx.emoji:
+      emoji_index: !!python/name:material.extensions.emoji.twemoji
+      emoji_generator: !!python/name:material.extensions.emoji.to_svg
+  - attr_list
+  - md_in_html
+  - tables
+  - toc:
+      permalink: true
+  - footnotes
+  - def_list
+  - pymdownx.tasklist:
+      custom_checkbox: true
+
+extra_javascript:
+  - javascripts/mathjax.js
+  - https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js
+
+extra_css:
+  - stylesheets/extra.css
+
+extra:
+  robots: noindex
+  social:
+    - icon: fontawesome/solid/envelope
+      link: mailto:darciogm1@insper.edu.br
+      name: Email
